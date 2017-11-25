@@ -13,6 +13,8 @@ In an encoding of booleans and OO pairs, we might want to distinguish uses of th
 
 What are the possibilities for a type system covering only arity?
 
+### Simply Typed Lambda Calculus [λ→]
+
 ## Polymorphism
 
 We can ask about the types of `#%app`, `if`, and `set!` as if they were functions, since for typing we don't care that they're not eager by-value. They're each polymorphic, but if used only with non-polymorphic types the type-checking can still work on types as values with a bottom-up evaluation.
