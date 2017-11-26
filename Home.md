@@ -27,6 +27,22 @@ Pierce 11.12: Lists.
 * typing rules appear to be equivalent to just declaring types for the functions and constants
 * ToDo: what happens when typing the Church encoding?
 
+## Subtyping
+S <: T
+* S is a subtype of T
+* an S can be safely used wherever a T can : Principle of Safe Substitution
+* set view: S is a subset of T
+* Subsumption : E |- t : S, and S <: T, => E |- t : T.
+* expect it to be reflexive and transitive
+
+Base types: can prescribe a subtype relationship.
+* Typically add a Top.
+
+Functions: contravariant in domain, covariant in codomain.
+
+Lists: covariant.
+* ToDo: consequences for the constant and functions.
+
 ## Polymorphism
 
 We can ask about the types of `#%app`, `if`, and `set!` as if they were functions, since for typing we don't care that they're not eager by-value. They're each polymorphic, but if used only with non-polymorphic types the type-checking can still work on types as values with a bottom-up evaluation.
