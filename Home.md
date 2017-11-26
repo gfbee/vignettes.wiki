@@ -21,6 +21,12 @@ Sequencing, dummy variables: ToDo.
 
 Ascription [type assertion]: ToDo.
 
+Pierce 11.12: Lists.
+* types List[T]
+* functions and constant: empty?[T], empty[T], cons[T], first[T], rest[T]
+* typing rules appear to be equivalent to just declaring types for the functions and constants
+* ToDo: what happens when typing the Church encoding?
+
 ## Polymorphism
 
 We can ask about the types of `#%app`, `if`, and `set!` as if they were functions, since for typing we don't care that they're not eager by-value. They're each polymorphic, but if used only with non-polymorphic types the type-checking can still work on types as values with a bottom-up evaluation.
